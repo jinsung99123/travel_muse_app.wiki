@@ -1,4 +1,4 @@
-## 🐞 MapPage 진입 시 앱 종료 및 TabController 오류 해결
+## MapPage 진입 시 앱 종료 및 TabController 오류 해결
 
 ### ❗️ 문제 요약
 
