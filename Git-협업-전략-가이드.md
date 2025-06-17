@@ -54,7 +54,7 @@ refactor: 불필요한 위젝 제거 및 정리
 - pull request extensions 사용
 - 브랜치 네이밍: 사용자이름/issue#번호
 
-'''
+```
 main ← 실제 운영 버전 (optional)
 │
 release ← 안정화된 릴리즈 버전들 (테스트, 오류 수정) 0.0.1 ~ 0.0.2
@@ -63,7 +63,7 @@ develop ← 모든 기능 브랜치가 병합되는 통합 개발 브랜치
 ├── feature/로그인
 ├── feature/댓글작성
 └── ...
-'''
+```
 
 
 ---
